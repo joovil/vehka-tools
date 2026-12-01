@@ -171,7 +171,7 @@ const MinutesSidebar = ({
 
         <Dropdown header={t("minutes.labels.items")}>
           <MultiLanguageListInput
-            placeholder={t("minutes.placeholders.attendants")}
+            placeholder={t("minutes.placeholders.items")}
             fieldKey="meetingItems"
             setData={setMinutesData}
           />
@@ -179,7 +179,7 @@ const MinutesSidebar = ({
 
         <Dropdown header={t("minutes.labels.otherItems")}>
           <MultiLanguageListInput
-            placeholder={t("minutes.placeholders.attendants")}
+            placeholder={t("minutes.placeholders.otherItems")}
             fieldKey="otherItems"
             setData={setMinutesData}
           />
